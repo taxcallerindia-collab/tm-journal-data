@@ -1,6 +1,20 @@
 {
     "journals": [
         {
+            "no": 2292,
+            "rev": 4,
+            "date": "21/12/2026",
+            "marks": 4458,
+            "logos": 715,
+            "logo_names": 2612,
+            "pages": 5622,
+            "files": 6,
+            "errors": [],
+            "csv": "journals/2292.csv.gz",
+            "bytes": 612877,
+            "done_at": "2026-12-21T07:44:57+00:00"
+        },
+        {
             "no": 2291,
             "rev": 4,
             "date": "14/12/2026",
@@ -1584,11 +1598,11 @@
         }
     ],
     "first": 2283,
-    "last_check": "2026-12-21T00:22:59+00:00",
+    "last_check": "2026-12-21T07:15:05+00:00",
     "last_error": "",
     "latest_on_ipindia": {
-        "no": 2291,
-        "date": "14/12/2026",
-        "files": 7
+        "no": 2292,
+        "date": "21/12/2026",
+        "files": 6
     }
 }
